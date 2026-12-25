@@ -1,0 +1,12 @@
+# 密钥和本地数据，永远不要提交
+.env
+VPigeonBot.db
+VPigeonBot.db-journal
+VPigeonBot.db-wal
+VPigeonBot.db-shm
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
